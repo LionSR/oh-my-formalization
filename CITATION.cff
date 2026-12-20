@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+title: "oh-my-formalization: Starter Kit for Lean 4 Formalization Projects"
+message: "If you use oh-my-formalization in your formalization project, please cite this repository."
+type: software
+version: "0.1.0"
+date-released: "2026-12-20"
+authors:
+  - family-names: Lu
+    given-names: Sirui
+    affiliation: "Max-Planck-Institut für Quantenoptik and Munich Center for Quantum Science and Technology"
+repository-code: "https://github.com/LionSR/oh-my-formalization"
+license: Apache-2.0
+keywords:
+  - Lean 4
+  - blueprint
+  - formal verification
+  - project template
